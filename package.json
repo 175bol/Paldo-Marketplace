@@ -1,0 +1,19 @@
+{
+  "name": "paldo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "npx hardhat test",
+    "dev": "cd frontend && npm run dev",
+    "start": "cd frontend && npm run dev"
+  },
+  "dependencies": {
+    "ethers": "^6.9.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "dotenv": "^16.3.1",
+    "hardhat": "^2.18.0",
+    "@openzeppelin/contracts": "^4.9.3"
+  }
+}
